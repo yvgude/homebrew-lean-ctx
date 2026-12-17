@@ -1,7 +1,7 @@
 class LeanCtx < Formula
   desc "Local LeanCTX Context Gateway for AI systems"
   homepage "https://leanctx.com"
-  version "3.12.21"
+  version "3.12.22"
   # lean-ctx: Apache-2.0. Bundled LeanCTX Cockpit binary: LeanCTX Cockpit
   # EULA (LicenseRef-LeanCTX-Cockpit-EULA), which SPDX cannot express.
   license all_of: ["Apache-2.0", :cannot_represent]
@@ -10,11 +10,11 @@ class LeanCtx < Formula
   # handles this formula as a source build and asks for current Command Line
   # Tools on macOS, although nothing is compiled.
   bottle do
-    root_url "https://github.com/yvgude/lean-ctx/releases/download/v3.12.21"
-    sha256 cellar: :any_skip_relocation, arm64_monterey: "3bf6e4d6e842adfccc2ce24dce4b41b0995e56c4121fe32b45d77db9174215e6"
-    sha256 cellar: :any_skip_relocation, monterey: "1db1c3044645c3274948ad5bfec8f0637e0e323a2adc97a2cb12840b731cd8c0"
-    sha256 cellar: :any_skip_relocation, arm64_linux: "c18d32fe800303e92d50385045fcd045a32232c21ce607c99a8c817fc1d8d6b7"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "ab0c6f350afd638a0acb876b092ddda4f7b880e3d67e6186f92c6f3607cbdbe7"
+    root_url "https://github.com/yvgude/lean-ctx/releases/download/v3.12.22"
+    sha256 cellar: :any_skip_relocation, arm64_monterey: "eef5809cb7e375327934d119aebae04c051aa694b371311fc2a7e2cb25aed35c"
+    sha256 cellar: :any_skip_relocation, monterey: "646ac8d35346a9fb277c4670c222127fb62103c35132e8963a4b0ef311d5a1d6"
+    sha256 cellar: :any_skip_relocation, arm64_linux: "60562914b25a904db97e08ab2e73bdd2a351148fe35b24f3d50d18d1a5439e0c"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "123e783a238503e692832dc9a7d9b57fabb56b865b7b2f8a84b8404fd02089ff"
   end
 
   # Semantic search (ctx_semantic_search / embeddings) loads
@@ -25,40 +25,40 @@ class LeanCtx < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/yvgude/lean-ctx/releases/download/v3.12.21/lean-ctx-aarch64-apple-darwin.tar.gz"
-      sha256 "ac4673d86f8126141d4fddb45ec7a6a3e82c82b5afd7aaa11a44d8dd2008a0ea"
+      url "https://github.com/yvgude/lean-ctx/releases/download/v3.12.22/lean-ctx-aarch64-apple-darwin.tar.gz"
+      sha256 "1323bf116352d4926869b7456b36012956bef7b9827d6ee9c9dc562c420956de"
 
       resource "cockpit" do
-        url "https://github.com/yvgude/lean-ctx/releases/download/v3.12.21/lean-ctx-cockpit-aarch64-apple-darwin.tar.gz"
-        sha256 "169603d0a2ba8ef458ecf8e852123b3bc847dc7a74eab413231c3014f3c9be70"
+        url "https://github.com/yvgude/lean-ctx/releases/download/v3.12.22/lean-ctx-cockpit-aarch64-apple-darwin.tar.gz"
+        sha256 "eeec0e2a80eb81cddcb591d548c656f4382d928a8948d720116103ec9f989b96"
       end
     else
-      url "https://github.com/yvgude/lean-ctx/releases/download/v3.12.21/lean-ctx-x86_64-apple-darwin.tar.gz"
-      sha256 "9cc8ea87efa4cd3dc5e5ebfb60657073ed151bb0925b62eafdad716cc2671d2f"
+      url "https://github.com/yvgude/lean-ctx/releases/download/v3.12.22/lean-ctx-x86_64-apple-darwin.tar.gz"
+      sha256 "d406839f139b8cacba990aa0656dd13f1464b5830d5d412c23cad9c0c612f81e"
 
       resource "cockpit" do
-        url "https://github.com/yvgude/lean-ctx/releases/download/v3.12.21/lean-ctx-cockpit-x86_64-apple-darwin.tar.gz"
-        sha256 "efe006702a9f3c1c4bac5b0875ec48f96ca576f17ac9b8b74d01152dda5b2ee1"
+        url "https://github.com/yvgude/lean-ctx/releases/download/v3.12.22/lean-ctx-cockpit-x86_64-apple-darwin.tar.gz"
+        sha256 "debe55798f428f0ec9d7f40f481d4d9525505ca0da1b9d3ea1dfbbaddfa0960c"
       end
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/yvgude/lean-ctx/releases/download/v3.12.21/lean-ctx-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4afcd2f07a52ea883754e43ae4d5d6418a11a23cf773ae5d7d2877b9509b082f"
+      url "https://github.com/yvgude/lean-ctx/releases/download/v3.12.22/lean-ctx-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b69d99e7ac2754e9e8c43afe5505f54dfec1e7ca336c8a62b62e63daea747917"
 
       resource "cockpit" do
-        url "https://github.com/yvgude/lean-ctx/releases/download/v3.12.21/lean-ctx-cockpit-aarch64-unknown-linux-gnu.tar.gz"
-        sha256 "72e3f0975215f7a874599668ce955b86f01c530f16d13f65f9f09171ef61df2b"
+        url "https://github.com/yvgude/lean-ctx/releases/download/v3.12.22/lean-ctx-cockpit-aarch64-unknown-linux-gnu.tar.gz"
+        sha256 "48282aeb0dba7c654d22a444031d68e014dccbafbee99c148244ef55f1c061df"
       end
     else
-      url "https://github.com/yvgude/lean-ctx/releases/download/v3.12.21/lean-ctx-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4f8f9d282285812bdd45dd03c1b47af8ceb9ef12ea006abd995ad5dc807ebe80"
+      url "https://github.com/yvgude/lean-ctx/releases/download/v3.12.22/lean-ctx-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9f05f8a2dc26ceec6ae16db565a7e5a516ad0fbceefade0db79c12ce2dd5ec83"
 
       resource "cockpit" do
-        url "https://github.com/yvgude/lean-ctx/releases/download/v3.12.21/lean-ctx-cockpit-x86_64-unknown-linux-gnu.tar.gz"
-        sha256 "126899d4c3cbb94adae8a2298a9002ef404b54ba4936146da26e672b0b938a92"
+        url "https://github.com/yvgude/lean-ctx/releases/download/v3.12.22/lean-ctx-cockpit-x86_64-unknown-linux-gnu.tar.gz"
+        sha256 "96b2c8f5a4ef9d017ac81e398426e07cfccca16538591cd86267d6c30dde31b8"
       end
     end
   end
@@ -82,7 +82,7 @@ class LeanCtx < Formula
   end
 
   test do
-    assert_match "lean-ctx 3.12.21", shell_output("#{bin}/lean-ctx --version")
+    assert_match "lean-ctx 3.12.22", shell_output("#{bin}/lean-ctx --version")
     assert_path_exists share/"lean-ctx/cockpit/manifest.json"
   end
 end
